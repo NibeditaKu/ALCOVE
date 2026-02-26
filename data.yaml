@@ -1,0 +1,12 @@
+
+path: /content/drive/MyDrive/Mall_dataset    # change this to your dataset path
+
+train: /content/drive/MyDrive/Mall_dataset/train/images
+val: /content/drive/MyDrive/Mall_dataset/valid/images
+test: /content/drive/MyDrive/Mall_dataset/test/images
+
+
+nc: 1
+
+names:
+  0: person
